@@ -18,8 +18,11 @@ public class ClassAndObject {
 
     public static void main(String[] args) {
         Hello h1 = new Hello();
-        h1.printName("shrutika");
-        h1.printAge(21);
+        h1.name="shrutika";
+        h1.age=21;
+       System.out.println(h1.name);
+       System.out.println(h1.age);
+
 
     }
 }
