@@ -4,9 +4,6 @@ class Vehicle {
     }
 }
 class Bike extends Vehicle{ 
-    
-
-
     Bike(){
         System.out.println("bike is started..");
     }

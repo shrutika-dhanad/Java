@@ -24,10 +24,10 @@ public static void main(String[] args) {
     c1.std="FYBCA";
     c1.age=19;
    c1.show();
-
+           
 
    Copyctor c2= new Copyctor(c1);
    c2.show();
-
+ 
 }    
 }

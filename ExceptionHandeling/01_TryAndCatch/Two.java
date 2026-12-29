@@ -1,6 +1,7 @@
 public class Two {
     public static void main(String[] args) {
         int a[] = new int[5];
+
         // try{
         //     System.out.println(s[6]);
 
@@ -20,12 +21,13 @@ public class Two {
 
         }catch(Exception e){
             System.out.println("catched the exception " + e.getMessage());
-        };
-
-
-    int getNumberFromArray(int a[])throws ArithmeticException {
-        return a[8];
+        }
     }
+
+    static int getNumberFromArray(int a[])
+     throws ArrayIndexOutOfBoundsException {
+        return a[8];
+    
 }
 
 }

@@ -1,21 +1,21 @@
-// // public class MathsInJava {
+public class MathsInJava {
 
-// //qs . print digits
+// qs . print digits
 
-// //     static void PrintDigits(int num){
-// //         while(num!=0){     //num =1478963!=0 t ->  %10= 3 , 147896!=0=> t 
-// //             int digits= num % 10;                           //1478 
-// //              System.out.println(digits);  //=3 , =6,=9,
-// //             num=num/10;       //num=147896 = 1478963/10  = 147896 , 147896/10 = 14789 
+    static void PrintDigits(int num){
+        while(num!=0){     //num =1478963!=0 t ->  %10= 3 , 147896!=0=> t 
+            int digits= num % 10;                           //1478 
+             System.out.println(digits);  //=3 , =6,=9,
+            num=num/10;       //num=147896 = 1478963/10  = 147896 , 147896/10 = 14789 
 
-// //         }
-// //     }
-// //      public static void main(String[] args) {
-// //          int num=1478963;
+        }
+    }
+     public static void main(String[] args) {
+         int num=1478963;
 
-// //          PrintDigits(num);
-// //      }
-// // }
+         PrintDigits(num);
+     }
+}
 
 // public class MathsInJava {
 
@@ -76,7 +76,7 @@
 //     }
 // }
 
-public class MathsInJava {
+// public class MathsInJava {
 
     static boolean isPrimeNumebr(int number) {
         // for(int i=2; i<number; i++){
@@ -196,4 +196,4 @@ public class MathsInJava {
         // int number=1;
         // System.out.println(isPrimeNumebr(number));
     }
-}
+// }
